@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Play Store</title>
+    <link rel="manifest" href="/manifest.json">
+    <style>
+        body { font-family: sans-serif; margin: 0; background: #fff; }
+        .header { padding: 15px; border-bottom: 1px solid #ddd; }
+        .container { padding: 20px; }
+        .app-header { display: flex; gap: 15px; align-items: center; }
+        .app-icon { width: 70px; height: 70px; border-radius: 15px; }
+        .app-name { font-size: 20px; font-weight: bold; margin: 0; }
+        .developer { color: #01875f; font-size: 14px; margin: 2px 0; }
+        .install-btn { 
+            background: #01875f; color: white; width: 100%; padding: 12px; 
+            border: none; border-radius: 8px; margin-top: 20px; font-size: 16px; font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="header"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" width="25"></div>
+    <div class="container">
+        <div class="app-header">
+            <img src="icon-512x512.png" class="app-icon">
+            <div>
+                <p class="app-name">Astronaut</p>
+                <p class="developer">100 HP gaming</p>
+            </div>
+        </div>
+        <button id="installBtn" class="install-btn">Install</button>
+    </div>
+
+    <script>
+        const installBtn = document.getElementById('installBtn');
+        installBtn.addEventListener('click', () => {
+            // Ekhane apnar 3rd party website link-ti boshan
+            window.location.href = "https://onlinepnplnk.com/nbV2CrOn/?subId1=%7Bclickid%7D"; 
+        });
+
+        // PWA register korar script
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js');
+        }
+    </script>
+</body>
+</html>
